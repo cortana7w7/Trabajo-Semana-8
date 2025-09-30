@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/README.md">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/README.md" />
+              <option name="updatedContent" value="# Simulación de Cajeros Bancarios con Concurrencia&#10;&#10;Este proyecto simula una cuenta bancaria siendo accedida por múltiples cajeros simultáneamente, demostrando el uso de sincronización en Java.&#10;&#10;## Diferencias entre código sincronizado y no sincronizado&#10;&#10;### Sin sincronización (`synchronized`)&#10;Cuando los métodos `depositar()` y `retirar()` no están sincronizados:&#10;- Pueden ocurrir condiciones de carrera&#10;- Múltiples hilos pueden acceder simultáneamente al saldo&#10;- El saldo final puede ser incorrecto&#10;- Se pueden producir retiros exitosos incluso cuando no hay saldo suficiente&#10;- No hay garantía de consistencia en los datos&#10;&#10;### Con sincronización (`synchronized`)&#10;Cuando los métodos están sincronizados como en este proyecto:&#10;- Solo un hilo puede acceder a los métodos críticos a la vez&#10;- El saldo se mantiene consistente&#10;- Las operaciones son atómicas&#10;- Se garantiza que no se pueda retirar más dinero del disponible&#10;- El saldo final siempre es correcto&#10;&#10;## Ejemplo práctico&#10;En nuestra simulación, tenemos una cuenta con 1000 y tres cajeros intentando retirar 500 cada uno. &#10;- Con sincronización: Solo dos cajeros podrán retirar exitosamente (1000 - 500 - 500 = 0), y el tercero recibirá un error de saldo insuficiente.&#10;- Sin sincronización: Podría darse el caso de que los tres cajeros vean un saldo de 1000 simultáneamente y todos realicen el retiro, dejando un saldo negativo o inconsistente." />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
